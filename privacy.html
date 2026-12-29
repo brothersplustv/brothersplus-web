@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — BrothersPlus TV</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;background:#0A1C30;color:#E8EEF5;margin:0;padding:24px;line-height:1.6}
+main{max-width:760px;margin:0 auto}
+h1{color:#F5C518;font-size:26px}
+h2{color:#F5C518;font-size:19px;margin-top:28px}
+a{color:#7FB2E5}
+.small{color:#9DB4CC;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — BrothersPlus TV</h1>
+<p class="small">Effective date: December 28, 2026<br>
+Provider: BrothersPlus TV · Contact: contacto@brothersplustvs.com · https://brothersplustvs.com</p>
+
+<p>This policy explains what the BrothersPlus TV app ("the app") does with information. The app is a player for the BrothersPlus TV subscription service. It contains no channels or playlists of its own, it sells nothing, and it shows no advertising.</p>
+
+<h2>What the app creates on your TV</h2>
+<p>The first time you open the app, it generates a device identifier in MAC format and a six-digit Key, and stores them on your TV. This identifier is created by the app itself; it is not your TV's real network hardware address, and it is not used to track you across other apps or websites. The app shows the MAC number and Key on screen so you can share them with BrothersPlus TV to activate your subscription.</p>
+
+<h2>What leaves your TV, and where it goes</h2>
+<p><strong>Activation.</strong> To learn whether your TV has been activated, the app queries our activation server, which runs on Google Firebase (Firestore) in the United States. The app does not send your MAC number and Key in plain text as a searchable record: it looks up a single record identified by a cryptographic hash (SHA-256) of the two values. If your TV has been activated, that record contains the service details we assigned to it — the streaming server address and the username and password of your subscription account — and the app downloads them so it can sign in for you. Records cannot be listed or browsed; a record can only be reached by someone who already knows both the MAC number and the Key.</p>
+<p><strong>Streaming.</strong> Once activated, the app connects directly from your TV to the streaming server of your subscription to load the catalog (channels, movies, series, program guide, cover art) and to play video. Like any internet connection, those servers necessarily see your IP address and the account being used, and the service provider may keep ordinary server logs for security, abuse prevention and troubleshooting.</p>
+<p><strong>Cover art and logos.</strong> Posters and channel logos are loaded from the addresses the catalog itself provides, which may include third-party image hosts. Those hosts see your IP address when your TV requests an image, as with any website.</p>
+<p>The app contains no advertising, no analytics or tracking software, and no social media components. It does not ask for your name, email address, payment details or location, and it does not access your TV's camera, microphone or files. Payment for a subscription, if you choose to buy one, happens entirely outside the app.</p>
+
+<h2>What stays on your TV</h2>
+<p>Your favorites, your playback positions ("continue watching"), your player preferences and the time of the last catalog update are stored only on your TV, separated by subscription account. We cannot see them. Uninstalling the app, or clearing its data, deletes them; it also deletes the generated MAC number and Key, which means the TV would need to be activated again with new values.</p>
+
+<h2>How long activation records are kept</h2>
+<p>We keep your TV's activation record while your subscription is active, so the app can keep working. When a subscription ends or you ask us to deactivate a TV, the record is deleted from the activation server and the app returns to its activation screen.</p>
+
+<h2>Sharing</h2>
+<p>We do not sell personal information. Information is shared only with the infrastructure needed to run the service — Google Firebase for the activation server and the streaming provider for the catalog and video — and when the law requires it.</p>
+
+<h2>Children</h2>
+<p>The app is intended for adults who hold a BrothersPlus TV subscription. It is not directed at children, and the catalog is not filtered by age inside the app.</p>
+
+<h2>Your choices</h2>
+<p>You can ask us at contacto@brothersplustvs.com to deactivate a TV, to delete its activation record, or to tell you what activation information we hold for a MAC number you control. Because favorites and playback positions never leave your TV, you can delete those yourself at any time by clearing the app's data or uninstalling it.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes in a way that matters — for example, if the app ever adds analytics — we will update this page and change the effective date above before the change ships.</p>
+
+<h2>Contact</h2>
+<p>BrothersPlus TV<br>
+contacto@brothersplustvs.com<br>
+https://brothersplustvs.com</p>
+</main>
+</body>
+</html>
